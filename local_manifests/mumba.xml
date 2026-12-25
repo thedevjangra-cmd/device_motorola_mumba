@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="parmodjiris" fetch="https://github.com/parmodjiris/" />
+
+  <!-- Device Trees (rr-17-dolby) -->
+  <project path="device/motorola/mumba" name="device_motorola_mumba" remote="parmodjiris" revision="rr-17-dolby" />
+  <project path="device/motorola/sm6450-common" name="device_motorola_sm6450-common" remote="parmodjiris" revision="rr-17-dolby" />
+
+  <!-- Kernel Trees -->
+  <project path="kernel/motorola/sm6450" name="kernel_motorola_sm6450" remote="parmodjiris" revision="rr-17" clone-depth="1" />
+  <project path="kernel/motorola/sm6450-devicetrees" name="kernel_motorola_sm6450-devicetrees" remote="parmodjiris" revision="rr-17" clone-depth="1" />
+  <project path="kernel/motorola/sm6450-modules" name="kernel_motorola_sm6450-modules" remote="parmodjiris" revision="rr-17" clone-depth="1" />
+
+  <!-- Vendor Trees (rr-17-dolby) -->
+  <project path="vendor/motorola/mumba" name="vendor_motorola_mumba" remote="parmodjiris" revision="rr-17-dolby" clone-depth="1" />
+  <project path="vendor/motorola/mumba-motcamera" name="vendor_motorola_mumba-motcamera" remote="parmodjiris" revision="rr-17-dolby" clone-depth="1" />
+  <project path="vendor/motorola/sm6450-common" name="vendor_motorola_sm6450-common" remote="parmodjiris" revision="rr-17-dolby" clone-depth="1" />
+
+  <!-- Hardware & Extras -->
+  <project path="hardware/motorola" name="hardware_motorola" remote="parmodjiris" revision="rr-17" />
+  <project path="hardware/dolby" name="hardware_dolby" remote="parmodjiris" revision="rr-17-dolby" />
+  <project path="packages/apps/GameBar" name="packages_apps_GameBar" remote="parmodjiris" revision="rr-17" />
+
+  <!-- Modified RR-17 Platform Repos -->
+  <remove-project name="frameworks_av" path="frameworks/av" />
+  <project path="frameworks/av" name="frameworks_av" remote="parmodjiris" revision="rr-17" groups="pdk,sysui-studio" clone-depth="1" />
+
+  <remove-project name="build_soong" path="build/soong" />
+  <project path="build/soong" name="build_soong" remote="parmodjiris" revision="rr-17" groups="pdk,tradefed,sysui-studio" clone-depth="1" />
+</manifest>

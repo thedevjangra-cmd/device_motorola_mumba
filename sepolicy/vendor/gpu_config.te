@@ -1,0 +1,8 @@
+# Adreno reads /data/vendor/gpu/qgl_config.txt for per-app GPU tuning.
+# On userdebug/eng builds, /data/vendor/gpu is labeled vendor_gles_data_file
+# by device/qcom/sepolicy_vndr/sm8750/generic/vendor/test/file_contexts;
+# user builds use vendor_gpu_config_file from sepolicy/vendor-user/.
+userdebug_or_eng(`
+allow { gmscore_app platform_app priv_app system_app untrusted_app_all parts_app } vendor_gles_data_file:dir r_dir_perms;
+allow { gmscore_app platform_app priv_app system_app untrusted_app_all parts_app } vendor_gles_data_file:file r_file_perms;
+')
