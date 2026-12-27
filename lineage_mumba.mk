@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from mumba device
 $(call inherit-product, device/motorola/mumba/device.mk)
 
-# Inherit some common RR stuff.
-$(call inherit-product, vendor/rr/config/common_full_phone.mk)
+# Inherit some common Evolution X stuff.
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-PRODUCT_NAME := rr_mumba
+PRODUCT_NAME := lineage_mumba
 PRODUCT_DEVICE := mumba
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
@@ -28,5 +28,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=mumba_g
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
-RR_MAINTAINER := Xray_Uncle
 WITH_GMS := true

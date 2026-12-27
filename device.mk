@@ -21,16 +21,11 @@ $(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
 # Display
 TARGET_SCREEN_DENSITY := 390
 
-# GameBar Performance Overlay
-PRODUCT_PACKAGES += \
-    GameBar \
-    init.gamebar.rc
-
 # FM
 TARGET_HAS_FM := true
 
 PRODUCT_PACKAGES += \
-    FM2
+    FMRadio
 
 # Init
 PRODUCT_PACKAGES += \
