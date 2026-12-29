@@ -29,3 +29,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 WITH_GMS := true
+SYNK_BUILD_TYPE := Official
+
